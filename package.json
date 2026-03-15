@@ -1,0 +1,15 @@
+{
+  "name": "astro-cloudflare-sentry-prerender-bug",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.29.3",
+  "scripts": {
+    "build": "astro build"
+  },
+  "dependencies": {
+    "astro": "6.0.4",
+    "@astrojs/cloudflare": "13.1.1",
+    "@sentry/astro": "10.43.0",
+    "@sentry/cloudflare": "10.43.0"
+  }
+}
