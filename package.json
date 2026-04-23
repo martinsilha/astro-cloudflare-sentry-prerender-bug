@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "astro": "6.0.4",
-    "@astrojs/cloudflare": "13.1.1",
+    "@astrojs/cloudflare": "13.1.10",
     "@sentry/astro": "10.43.0",
     "@sentry/cloudflare": "10.43.0"
   }
